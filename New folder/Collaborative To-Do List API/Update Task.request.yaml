@@ -1,0 +1,12 @@
+$kind: http-request
+url: http://localhost:5000/api/tasks/PASTE_TASK_ID_HERE
+method: PUT
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "isCompleted": true
+    }
+order: 5000

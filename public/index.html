@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>My To-Do List</h1>
+        <p class="subtitle">Manage your daily tasks easily.</p>
+
+        <form id="taskForm">
+            <input
+                type="text"
+                id="title"
+                placeholder="Enter your task..."
+                maxlength="100"
+                required
+            >
+            <button type="submit">Add Task</button>
+        </form>
+
+        <p id="message"></p>
+
+        <div class="task-header">
+            <h2>Your Tasks</h2>
+            <button id="showAll">All Tasks</button>
+            <button id="showPending">Pending</button>
+            <button id="showCompleted">Completed</button>
+        </div>
+
+        <div id="taskList"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

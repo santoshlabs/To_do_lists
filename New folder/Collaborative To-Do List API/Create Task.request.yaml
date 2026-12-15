@@ -1,0 +1,15 @@
+$kind: http-request
+url: http://localhost:5000/api/tasks
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "title": "Complete REST API assignment",
+      "description": "Test the API using Postman",
+      "isCompleted": false,
+      "dueDate": "2026-12-20"
+    }
+order: 1000
